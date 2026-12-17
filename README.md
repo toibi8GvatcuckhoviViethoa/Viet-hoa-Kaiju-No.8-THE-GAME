@@ -22,4 +22,4 @@ Hỗ trợ tự động tải và cập nhật bản dịch mới nhất mỗi k
 ## Lưu ý & Báo lỗi
 
 - Lần đầu mở game có thể mất thêm vài giây để tải dữ liệu từ điển.
-- Nếu phát hiện lỗi dịch thuật, sai chính tả hoặc tràn khung chữ, hãy gửi báo lỗi tại mục **[Issues](../../issues)** *(hoặc liên hệ: page Facebook: Tôi bị 8G vắt cực khô để Việt hóa)*.
+- Nếu phát hiện lỗi dịch thuật, sai chính tả hoặc tràn khung chữ, hãy gửi báo lỗi tại mục **[Issues](../../issues)** *(hoặc liên hệ page Facebook: Tôi bị 8G vắt cực khô để Việt hóa)*.
