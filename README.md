@@ -17,7 +17,7 @@ Hỗ trợ tự động tải và cập nhật bản dịch mới nhất mỗi k
 
 ## Cách gỡ Việt hóa
 
-- Xóa file `version.dll`, thư mục `KaijuVH_Cache` và file `KaijuVH_log.txt` trong thư mục cài đặt game.
+- Xóa file `version.dll`, thư mục `KaijuVH_Cache` trong thư mục cài đặt game.
 
 ## Lưu ý & Báo lỗi
 
