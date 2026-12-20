@@ -122,5 +122,21 @@
   "<style=RushVeryHard>TRÈS DIFFICILE</style>": "<style=RushVeryHard>RẤT KHÓ</style>",
   "Sélectionné": "Đang chọn",
   "Sélectionné\u00a0: {0}": "Đang chọn: {0}",
-  "Sélectionné : {0}": "Đang chọn: {0}"
+  "Sélectionné : {0}": "Đang chọn: {0}",
+  "<style=Plus>Niv.<color=#00000000>.</color></style>": "<style=Plus>Cấp<color=#00000000>.</color></style>",
+  "<style=UniPartsRarityNoneStep>Non activé</style>": "<style=UniPartsRarityNoneStep>Chưa kích hoạt</style>",
+  "<style=Minus>Matériaux requis insuffisants.</style>": "<style=Minus>Không đủ nguyên liệu yêu cầu.</style>",
+  "Phase d'éveil :<color=#00000000>.</color>0": "Tầng Thức Tỉnh:<color=#00000000>.</color>0",
+  "Phase d'éveil :<color=#00000000>.</color>1": "Tầng Thức Tỉnh:<color=#00000000>.</color>1",
+  "Phase d'éveil :<color=#00000000>.</color>2": "Tầng Thức Tỉnh:<color=#00000000>.</color>2",
+  "Phase d'éveil :<color=#00000000>.</color>3": "Tầng Thức Tỉnh:<color=#00000000>.</color>3",
+  "Phase d'éveil :<color=#00000000>.</color>4": "Tầng Thức Tỉnh:<color=#00000000>.</color>4",
+  "Phase d'éveil :<color=#00000000>.</color>5": "Tầng Thức Tỉnh:<color=#00000000>.</color>5",
+  "Phase d'éveil :<color=#00000000>.</color>6": "Tầng Thức Tỉnh:<color=#00000000>.</color>6",
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>1</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>1</style>",
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>2</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>2</style>",
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>3</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>3</style>",
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>4</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>4</style>",
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>5</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>5</style>",
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>6</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>6</style>"
 }
