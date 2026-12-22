@@ -138,5 +138,7 @@
   "<style=Plus>Phase d'éveil :<color=#00000000>.</color>3</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>3</style>",
   "<style=Plus>Phase d'éveil :<color=#00000000>.</color>4</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>4</style>",
   "<style=Plus>Phase d'éveil :<color=#00000000>.</color>5</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>5</style>",
-  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>6</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>6</style>"
+  "<style=Plus>Phase d'éveil :<color=#00000000>.</color>6</style>": "<style=Plus>Tầng Thức Tỉnh:<color=#00000000>.</color>6</style>",
+  "Attaque ultime en AUTO": "Dùng Tuyệt Kỹ khi bật AUTO",
+  "Bataille de scor…": "Đấu Tính Điểm"
 }
