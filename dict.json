@@ -147,5 +147,10 @@
   "Bataille de scor…": "Đấu Tính Điểm",
   "GAGNÉ": "THẮNG",
   "PERDU": "THUA",
-  "Aucune image": "Không có ảnh"
+  "Aucune image": "Không có ảnh",
+  "{0} j {1} h {2} min": "{0}d {1}h {2}m",
+  "{0} j {1} h {2} min {3} s": "{0}d {1}h {2}m {3}s",
+  "{0} h {1} min {2} s": "{0}h {1}m {2}s",
+  "{0} h {1} min": "{0}h {1}m",
+  "{0} min {1} s": "{0}m {1}s"
 }
